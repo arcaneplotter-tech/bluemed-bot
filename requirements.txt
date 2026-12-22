@@ -1,0 +1,4 @@
+openpyxl
+tzdata
+fpdf2==2.9.0
+uharfbuzz

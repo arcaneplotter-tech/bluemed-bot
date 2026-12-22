@@ -1,0 +1,5 @@
+﻿type,prompt,choice_1,choice_2,choice_3,choice_4,choice_5,choice_6,accepted,explanation,tags,path,lecture_kind,shuffle,needs_image,active,image
+single,مثال: أكثر عضو يصاب في الإصابات البطنية الكليلة؟,الطحال,الكبد,الكلية,المعدة,,,1,,طوارئ,Surgery > Trauma > Lecture 1,theory,yes,no,no,
+multi,مثال: اختار كل المسببات الصحيحة,أ,ب,ج,د,,,"1,3",,,Surgery > Trauma > Lecture 1,theory,no,no,no,
+written,مثال: اسم الجراحة المستخدمة لاستئصال المرارة؟,,,,,,,Cholecystectomy|استئصال المرارة,,,Surgery > Biliary > Lecture 2,practical,no,no,no,
+matching,مثال: وصّل كل عضو بوظيفته,الكبد => تصنيع الصفراء,الطحال => تنقية الدم,,,,,,,,Clinical > Lecture 5,case,no,no,no,
